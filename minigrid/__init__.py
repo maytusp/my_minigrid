@@ -11,6 +11,14 @@ __version__ = "2.5.0"
 
 
 def register_minigrid_envs():
+    # GoalSequenceNavigation
+    # ----------------------------------------
+
+    register(
+        id="GoalSeqNav-v0",
+        entry_point="minigrid.envs:GoalSequenceNavigationEnv",
+    )
+
     # BlockedUnlockPickup
     # ----------------------------------------
 
